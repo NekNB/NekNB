@@ -13,8 +13,8 @@
 Современные технологии - это круто, но для меня важно, чтобы они не выходили за рамки инструмента
 🛡️Отдельное внимание - безопасность и автоматизация процессов
 ###
-<h3 align="left">Технологии </h3>
-<div align="left">
+<h3 align="center">Технологии </h3>
+<div align="center">
 <img width="40" src="https://raw.githubusercontent.com/NekNB/NekNB/refs/heads/main/assets/golang.png"/>
 <img width="12" />
 <img width="40" src="https://raw.githubusercontent.com/NekNB/NekNB/refs/heads/main/assets/python.png"/>
