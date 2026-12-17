@@ -3,7 +3,7 @@
 </div>
 <div align="center"> 
 <p><b>Русский</b> | <a href="README.en.md">English</a></p>
-<h2 style="margin: 0"> Привет 👋 Меня зовут NekN!</h2>
+<h2 style="margin: 0"> Hello 👋 I`m NekNB!</h2>
 </div>
 
 ### About me
