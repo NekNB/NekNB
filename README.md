@@ -12,14 +12,19 @@
 🤖**Разработчик с ИИ, а не ИИ с разработчиком**
 Современные технологии - это круто, но для меня важно, чтобы они не выходили за рамки инструмента
 🛡️Отдельное внимание - безопасность и автоматизация процессов
-
-### Технологии
+###
+<h3 align="left">Технологии </h3>
 <div align="left">
-
-<img width="80" src="https://raw.githubusercontent.com/NekNB/NekNB/refs/heads/main/assets/golang.png"/>
-  <img width="12" />
-
-
-<img width="80" src="https://raw.githubusercontent.com/NekNB/NekNB/refs/heads/main/assets/docker.png"/>
-
+<img width="40" src="https://raw.githubusercontent.com/NekNB/NekNB/refs/heads/main/assets/golang.png"/>
+<img width="12" />
+<img width="40" src="https://raw.githubusercontent.com/NekNB/NekNB/refs/heads/main/assets/python.png"/>
+<img width="12" />
+<img width="40" src="https://raw.githubusercontent.com/NekNB/NekNB/refs/heads/main/assets/docker.png"/>
+<img width="12" />
+<img width="40" src="https://raw.githubusercontent.com/NekNB/NekNB/refs/heads/main/assets/nushell.png"/>
+<img width="40" src="https://raw.githubusercontent.com/NekNB/NekNB/refs/heads/main/assets/typescript.png"/>
+<img width="12" />
+<img width="40" src="https://raw.githubusercontent.com/NekNB/NekNB/refs/heads/main/assets/javascript-light.png"/>
+<img width="12" />
+<img width="40" src="https://raw.githubusercontent.com/NekNB/NekNB/refs/heads/main/assets/nextjs.png"/>
 </div>
