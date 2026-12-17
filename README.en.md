@@ -8,9 +8,8 @@
 
 ### About me
 **FullStack-developer with DevSecOps functions**
-
-🤖 A developer working with AI, not an AI working with a developer. Modern technology is powerful, but for me it must remain a tool — never more.
-
+🤖 A developer working with AI, not an AI working with a developer<br>
+&emsp;Modern technology is powerful, but for me it must remain a tool — never more<br>
 🛡️ Dedicated focus on security and process automation.
 
 ###
